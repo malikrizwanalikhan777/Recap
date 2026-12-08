@@ -1,0 +1,6 @@
+{
+  "name": "RecapCut",
+  "description": "YouTube video recap & Judge Judy AI narration studio with yt-dlp, Gemini voices, animated captions, and FFmpeg video rendering.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
